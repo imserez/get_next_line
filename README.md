@@ -6,9 +6,7 @@
 
 ## 📖 Overview
 
-**Get Next Line** is a C function that reads a file line by line from a file descriptor. While standard libraries in high-level languages provide this out-of-the-box, implementing it in C requires precise management of memory allocation and buffers.
-
-From a **Systems Engineering** perspective, this project explores the concept of **Static Storage Duration**. The challenge lies in managing a variable-size buffer that must persist data between function calls without leaking memory, effectively creating a stateful reader for input streams.
+**Get Next Line** is a C function that reads a file line by line from a file descriptor.
 
 This implementation allows for reading from multiple file descriptors simultaneously (Bonus) and handling arbitrary buffer sizes defined at compile time.
 
