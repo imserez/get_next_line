@@ -28,7 +28,7 @@ The project contains the logic to handle the read buffer and the line extraction
 | `get_next_line.h` | Header file with prototypes and the `BUFFER_SIZE` macro definition. |
 | `*_bonus.c` | Extended functionality to handle multiple file descriptors simultaneously. |
 
-## 🚀 Usage & Integration
+## Usage & Integration
 
 The function prototype is:
 ```c
