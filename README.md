@@ -4,20 +4,20 @@
 ![Standard](https://img.shields.io/badge/Standard-C99-green.svg)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey.svg)
 
-## 📖 Overview
+## Overview
 
 **Get Next Line** is a C function that reads a file line by line from a file descriptor.
 
 This implementation allows for reading from multiple file descriptors simultaneously (Bonus) and handling arbitrary buffer sizes defined at compile time.
 
-## 🛠 Technical Concepts
+## Technical Concepts
 
 * **Static Variables:** Utilizing static memory to store "leftover" data from a `read()` call that hasn't yet been returned as a line.
 * **File Descriptor Management:** Direct interaction with the kernel's file table via integer handles.
 * **Buffer Management:** Handling data chunks of variable sizes (defined by `BUFFER_SIZE`) to optimize I/O calls.
 * **Memory Safety:** Ensuring all dynamic allocations are freed correctly, even in error states or EOF.
 
-## 📂 Content
+## Content
 
 The project contains the logic to handle the read buffer and the line extraction.
 
@@ -68,7 +68,7 @@ int main(void)
     return (0);
 }
 ```
-## 🌟 Bonus Features
+## Bonus Features
 
 The Bonus implementation adds support for **multiple file descriptors** simultaneously:
 
@@ -82,9 +82,9 @@ gcc -Wall -Wextra -Werror -D BUFFER_SIZE=1024 \
     main.c get_next_line_bonus.c get_next_line_utils_bonus.c -o multi_fd_reader
 ```
 
-## 👨‍💻 Author
+## Author
 
-**Sergi Juarez** *Systems Software Engineer | RISC-V & Kernel Enthusiast*
+**Sergi Juarez** 
 
 - **GitHub:** [imserez](https://github.com/imserez)
 - **LinkedIn:** [sergijuarez](https://www.linkedin.com/in/sergijuarez)
